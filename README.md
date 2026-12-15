@@ -55,7 +55,7 @@
 
 ---
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AnirudhManda0&label=PROFILE%20TRAFFIC&color=blueviolet&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=Sriram&label=PROFILE%20TRAFFIC&color=blueviolet&style=for-the-badge" />
 </div>
 
 ##  Tech Stack
