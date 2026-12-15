@@ -23,7 +23,7 @@
     <a href="https://x.com/SpiritualGamble">
       <img src="https://img.icons8.com/3d-fluency/94/x.png" width="55"/>
     </a>
-    <a href="https://www.linkedin.com/in/anirudh-manda-186532309/">
+    <a href="https://www.linkedin.com/authwall?trkInfo=AQGHcGT3Scn7CwAAAaJ4akhoQwwnWaASeJZyzsVA7LX6jSm79JHdQWKR7Z8yb9aCq6AnaUHlyX__Ir_iZRk6YuDi14jYWLcVskc5Y-NZiSKv9t5ZaQT-iBKjZ11gU53xI3ou0vc=&sessionRedirect=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fsriram-manda-b57847453%2F">
       <img src="https://img.icons8.com/bubbles/100/linkedin.png" width="55"/>
     </a>
  <a href="mailto:mandasriram072@gmail.com">
