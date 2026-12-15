@@ -34,7 +34,7 @@
       alt="Email Sriram Manda"
     />
   </a>
-<a href="https://github.com/ContinenceBadger">
+<a href="https://github.com/SriramManda">
       <img src= "https://img.icons8.com/?size=100&id=103413&format=png&color=000000" width="55"/>
     </a>
      
