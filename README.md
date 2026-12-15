@@ -115,66 +115,63 @@
 
 ##  Main Projects
 
-> *These are my primary projects showcasing blockchain development, AI/ML, and full-stack engineering*
+> *These are my primary projects*
 
 ---
 
-### 🔷 StreamFi_Project- Algorand Payment Streaming
+###  MoleculeSim AI - Molecular Dynamics & Protein-Ligand Interaction Analysis
 
 **Tech Stack:**  
-![Algorand](https://img.shields.io/badge/Algorand-000000?style=flat-square&logo=algorand&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
+![OpenMM](https://img.shields.io/badge/OpenMM-00599C?style=flat-square&logo=python&logoColor=white)
+![GROMACS](https://img.shields.io/badge/GROMACS-306998?style=flat-square&logo=python&logoColor=white)
+![MDAnalysis](https://img.shields.io/badge/MDAnalysis-4B8BBE?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 
 **Description:**  
-Real-time cryptocurrency payment streaming platform built on Algorand blockchain with smart contract automation, continuous payment flows, and Docker-based deployment.
+Computational molecular simulation platform focused on understanding the dynamic behavior of biological macromolecules. Explores protein-ligand interactions, molecular stability, conformational changes, and binding behavior through molecular dynamics simulations. Uses trajectory analysis and molecular visualization to investigate biomolecular interactions and support computational drug discovery research.
 
-🔗 **[View Repository](https://github.com/AnirudhManda0/AlgorandProjects)**
-
----
-
-### 🔷 FinLit-AI - Financial Literacy Assistant
-
-**Tech Stack:**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+🔬 **Research Area:** Molecular Dynamics | Structural Biology | Protein-Ligand Interactions | Computational Chemistry
 
 
-**Description:**  
-AI-powered multilingual financial literacy application with voice interaction in Hindi and English, real-time financial news integration, and RAG-based Q&A system.
-
-🔗 **[View Repository](https://github.com/AnirudhManda0/finlit-ai)**
-
----
-
-### 🔷 Climate_Plan AI
+###  DrugAI Discovery - AI-Powered Drug Discovery & Toxicity Prediction
 
 **Tech Stack:**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![LoRaWAN](https://img.shields.io/badge/LoRaWAN-009999?style=flat-square&logo=lora&logoColor=white)
+![RDKit](https://img.shields.io/badge/RDKit-2C7A7B?style=flat-square&logo=python&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![DeepChem](https://img.shields.io/badge/DeepChem-306998?style=flat-square&logo=python&logoColor=white)
 
 **Description:**  
-Traditional satellite / city‑station data is too coarse to spot a fire spark, toxic plume, or heat‑stroke hotspot on your block.
-Our solution plants low‑cost sensor nodes every 100–250 m, streams the data, and lets AI tell each user—or an entire enterprise—exactly what to do next,and came 1ˢᵗ runner_up in climate_X_Hackathon.
+AI-driven drug discovery platform designed to accelerate early-stage pharmaceutical research through machine learning and molecular informatics. Analyzes chemical structures and molecular fingerprints to predict drug-like properties, toxicity risks, and potential biological activity. Integrates cheminformatics and predictive modeling to support virtual compound screening and candidate prioritization.
 
-🔗 **[View Repository](https://github.com/AnirudhManda0/Climate_Planner_AI)**
+ **Research Area:** Drug Discovery | Cheminformatics | Molecular Toxicity | Computational Pharmacology
+
+
+###  ProtFold AI - Protein Structure Prediction & Analysis
+
+**Tech Stack:**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Biopython](https://img.shields.io/badge/Biopython-306998?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+**Description:**  
+AI-powered computational biology platform focused on protein folding and molecular structure analysis. Uses deep learning and protein language models to analyze amino acid sequences, explore protein structure prediction, and visualize 3D molecular configurations. Integrates biological sequence processing, structural analysis, and molecular visualization to support computational drug discovery and protein research.
+
+ **Research Area:** Protein Folding | Structural Bioinformatics | Computational Chemistry | AI for Drug Discovery
 
 ---
 
 <div align="center">
 
 
-###   *"Building the future, one commit at a time"*
+###   *"Building the Future, One Molecule at a Time."*
 ---
 
 </div>
