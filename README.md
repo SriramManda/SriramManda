@@ -7,7 +7,7 @@
 
 <div align="left">
  <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2000&pause=700&color=00FF00&center=false&vCenter=true&width=450&cursor=%7C&lines=Hi%2C+I'm+Anirudh+Manda+👋🏻;Data+Engineer;Data+Driven+Problem+Solver;Can+Code+Without+AI;Turning+Data+Into+Decisions"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2000&pause=700&color=00FF00&center=false&vCenter=true&width=450&cursor=%7C&lines=Hi%2C+I'm+Sriram+Manda+👋🏻;Data+Engineer;Data+Driven+Problem+Solver;Can+Code+Without+AI;Turning+Data+Into+Decisions"/>
 </a>
 
 
@@ -26,7 +26,7 @@
     <a href="https://www.linkedin.com/in/anirudh-manda-186532309/">
       <img src="https://img.icons8.com/bubbles/100/linkedin.png" width="55"/>
     </a>
- <a href="mailto:anirudhmanda@proton.me">
+ <a href="mailto:mandasriram072@gmail.com">
     <img 
       width="50" 
       height="50" 
