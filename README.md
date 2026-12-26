@@ -34,16 +34,12 @@
       alt="Email Sriram Manda"
     />
   </a>
-<a href="https://github.com/SriramManda">
+<a href="https://my-portfolio-amber-mu-40.vercel.app/">
       <img src= "https://img.icons8.com/?size=100&id=103413&format=png&color=000000" width="55"/>
     </a>
      
   </p>
-  <p>
-    <a href="https://my-portfolio-amber-mu-40.vercel.app">
-      <img src="https://img.shields.io/badge/Live_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
-    </a>
-  </p>
+  
 </div>
 
 </td>
